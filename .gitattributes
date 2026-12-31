@@ -1,0 +1,18 @@
+# Images / docs
+*.png binary
+*.jpg binary
+*.pdf binary
+*.PcbDoc binary
+*.SchDoc binary
+*.PrjPcb binary
+*.md text eol=lf
+*.csv text eol=lf
+*.ino text eol=lf
+*.m text eol=lf
+
+*.STEP binary
+*.step binary
+*.stp binary
+*.STL binary
+*.mp4 binary
+*.zip binary

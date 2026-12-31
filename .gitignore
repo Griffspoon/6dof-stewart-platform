@@ -24,8 +24,8 @@
 !/cad/
 !/cad/README.md
 !/cad/step/
-!/cad/step/001_6dof-platform_A.STEP
-!/cad/step/001_6dof-platform_B.STEP
+!/cad/step/001_6dof-platform_A.STEP.zip
+!/cad/step/001_6dof-platform_B.STEP.zip
 !/cad/step/103_SG90 single arm horn.step
 !/cad/step/GY-521_MPU6050 Accelerometer.step
 !/cad/step/Printing A/
@@ -44,7 +44,7 @@
 !/cad/step/arduino/PCB.PcbDoc
 !/cad/step/arduino/TOP.SchDoc
 !/cad/stl/
-!/cad/stl/001_6dof-platform_A.STL
+!/cad/stl/001_6dof-platform_A.STL.zip
 !/cad/stl/105 spacer5s.STL
 !/cad/stl/SER0037 3D Model.stp
 !/data/

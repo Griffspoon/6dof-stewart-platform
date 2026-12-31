@@ -1,0 +1,23 @@
+item,assembly,description,status,qty,make_or_buy,material_or_brand,model,supplier,seller_sku,link,order_qty,per_unit,unit_cost_usd,discount_usd,net_usd,cad_ref,cad_qty,notes
+CTRL,Control,Uno Rev3 ATmega328P,Prototype,1,buy,Arduino,A000066,Amazon / Arduino,,https://store.arduino.cc/products/arduino-uno-rev3,1,1,27.60,0.00,27.60,909,1,USB-B serial controller
+SERVO,Actuation,9 g 270 degree metal gear positional servo,Prototype,6,buy,DFRobot,SER0046,DigiKey,1738-SER0046-ND,https://www.digikey.com/en/products/detail/dfrobot/SER0046/11613083,6,1,6.90,0.00,41.40,,,4.8-6 V catalog rating. Analog feedback unused. Check installed shaft coordinates.
+JOINT,Linkage,Male rod ends - M3 - 12 pack,Prototype,12,buy,LUISAS,SA3T/K M3,Amazon / geyingmei,,https://www.amazon.com/dp/B0CHNHW2ND,1,12,22.02,2.64,19.38,,,Installed SA3T/K M3. Earlier project link is a candidate. Receipt confirms variant but omits ASIN. Two per spacer.
+TOP,Structure,Moving plate,Prototype,1,make,PLA,,,,,,,,,,101,1,Printed part
+BASE,Structure,Lower platform,Prototype,1,make,PLA,,,,,,,,,,102,1,Printed part. Motor bodies reversed for cable exit.
+SPACER,Linkage,Printed link spacer,Prototype,6,make,PLA,,,,,,,,,,105,6,Rod ends thread into spacer. Check assembled center spacing.
+HORN,Actuation,Printed single-arm servo horn adapter,Prototype,6,make,PLA,,,,,,,,,,20 mm adapter trials,,Installed. Exact trial suffix unrecorded. Verify effective radius.
+IMU,Sensing,Accelerometer and gyroscope module,Optional,1,buy,HiLetgo,GY-521 MPU-6050,Amazon / HiLetgo,,https://hiletgo.com/ProductDetail/2157948.html,1,1,6.99,0.00,6.99,907,1,Purchased and disconnected. Required by Uno_Bench_Check only.
+LEVEL,Sensing,Bidirectional logic level converter,Optional,1,buy,SparkFun,BOB-12009,Amazon / SparkFun Electronics Inc.,,https://www.sparkfun.com/sparkfun-logic-level-converter-bi-directional.html,1,1,4.99,0.00,4.99,,,Purchased and disconnected. Catalog match by description. Board revision unconfirmed.
+PSU,Power,Desktop bench power supply,Bench,1,,,,,,,,,,,,,,Used for servo power. The display shows 5.00 V during the demo. Rated current not recorded.
+PROTO,Wiring,Breadboard,Bench,1,,,,,,,,,,,,,,Prototype wiring. Current capacity unverified.
+WIRE,Wiring,Interconnects and power distribution,Bench,,,,,,,,,,,,,,,Quantities and ratings unrecorded
+USB,Control,USB data cable for Uno,Bench,1,,,,,,,,,,,,,,USB-B at controller
+INSERT,Structure,M3 x 6 heat-set insert,Prototype,18,buy,,94459A140,McMaster-Carr,,https://www.mcmaster.com/94459A140/,,,,,,,18,Installed per CAD. McMaster number is a model reference. Purchase source unconfirmed.
+SCREW1,Hardware,Brass socket head screw (CAD specification),Prototype,6,buy,,90349A103,McMaster-Carr,,https://www.mcmaster.com/90349A103/,,,,,,908,6,Installed per CAD. McMaster number is a model reference. Purchase source unconfirmed.
+SCREW2,Hardware,M3 x 12 brass socket head screw (CAD specification),Prototype,12,buy,,90349A106,McMaster-Carr,,https://www.mcmaster.com/90349A106/,,,,,,,12,Installed per CAD. McMaster number is a model reference. Purchase source unconfirmed.
+NUT,Hardware,M3 nut and washer assembly,Prototype,12,,,,,,,,,,,,004,12,Assembly 004 includes two washers. No separate nut SKU is identified in STEP.
+WASHER,Hardware,Washer,Prototype,24,,,,,,,,,,,,106,24,Already counted inside assembly 004. Do not add twice.
+CAD_JOINT,Linkage,Rod end reference,CAD only,,buy,,59935K11,McMaster-Carr,,https://www.mcmaster.com/59935K11/,,,,,,59935K11,12,Reference model only. Do not add to the purchased pack.
+NANO,Control,Nano ESP32 with headers,Superseded,,buy,Arduino,ABX00083,Amazon / Arduino,,https://store.arduino.cc/products/nano-esp32-with-headers,1,1,19.30,0.00,19.30,906,,Earlier controller selection
+OLD_SERVO,Actuation,5 V 360 degree continuous rotation micro servo,Rejected,,buy,DFRobot,SER0037,DigiKey,1738-1247-ND,https://www.digikey.com/en/products/detail/dfrobot/SER0037/7087144,6,1,7.90,0.00,47.40,901,6,Historical continuous variant. Excluded from positional build. Original price before return credit.
+STOCK_HORN,Actuation,Single-arm servo horn reference,CAD only,,,,,,,,,,,,,103,6,Original horn geometry. Do not count as a second adapter.
