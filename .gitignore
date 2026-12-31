@@ -1,0 +1,86 @@
+# Only reviewed paths are eligible. Add new exceptions after checking content.
+*
+!/.gitattributes
+!/.gitignore
+!/CHANGELOG.md
+!/DESIGN_DECISIONS.md
+!/README.md
+!/analysis/
+!/analysis/Matlab SIM/
+!/analysis/Matlab SIM/stewart_platform_IK.m
+!/analysis/README.md
+!/analysis/Six_Servo_Unloaded_Demo/
+!/analysis/Six_Servo_Unloaded_Demo/Six_Servo_Unloaded_Demo.ino
+!/analysis/Stewart_Platform_Cartesian_Neutral_V7.m
+!/analysis/Stewart_Platform_Cartesian_Neutral_V7/
+!/analysis/Stewart_Platform_Cartesian_Neutral_V7/Stewart_Platform_Cartesian_Neutral_V7.ino
+!/analysis/Uno_Bench_Check/
+!/analysis/Uno_Bench_Check/Uno_Bench_Check.ino
+!/archive/
+!/archive/README.md
+!/bom/
+!/bom/README.md
+!/bom/bom.csv
+!/cad/
+!/cad/README.md
+!/cad/step/
+!/cad/step/001_6dof-platform_A.STEP
+!/cad/step/001_6dof-platform_B.STEP
+!/cad/step/103_SG90 single arm horn.step
+!/cad/step/GY-521_MPU6050 Accelerometer.step
+!/cad/step/Printing A/
+!/cad/step/Printing A/101 - platform_A.STEP
+!/cad/step/Printing A/102 - lower platform_A.STEP
+!/cad/step/Printing A/103_SG90 single arm horn_A.STEP
+!/cad/step/Printing A/105 spacer_A.STEP
+!/cad/step/Printing A/SER0046_single_arm_horn_adapter_20mm.STEP
+!/cad/step/Printing A/SER0046_single_arm_horn_adapter_20mm_A.STEP
+!/cad/step/Printing A/SER0046_single_arm_horn_adapter_20mm_B.STEP
+!/cad/step/Printing A/SER0046_single_arm_horn_adapter_20mm_C.STEP
+!/cad/step/arduino/
+!/cad/step/arduino/License.txt
+!/cad/step/arduino/NANO_ESP32.step
+!/cad/step/arduino/NanoESP32.PrjPcb
+!/cad/step/arduino/PCB.PcbDoc
+!/cad/step/arduino/TOP.SchDoc
+!/cad/stl/
+!/cad/stl/001_6dof-platform_A.STL
+!/cad/stl/105 spacer5s.STL
+!/cad/stl/SER0037 3D Model.stp
+!/data/
+!/data/README.md
+!/data/processed/
+!/data/processed/.gitkeep
+!/data/raw/
+!/data/raw/.gitkeep
+!/docs/
+!/docs/6DOF_Platform_Uno_Electronics.pdf
+!/docs/ACCEL.GYRO SCHEMATIC.jpg
+!/docs/README.md
+!/docs/Uno_R3_Wiring_and_PFD.pdf
+!/docs/arduino/
+!/docs/arduino/ABX00083-datasheet.pdf
+!/docs/connections/
+!/docs/connections/linkage-hardware.md
+!/docs/images/
+!/docs/images/bench.jpg
+!/docs/images/platform-demo.mp4
+!/docs/images/platform.jpg
+!/docs/servo docs/
+!/docs/servo docs/SER0037_Web.pdf
+!/docs/servo docs/full_rotation_servo_test/
+!/docs/servo docs/full_rotation_servo_test/full_rotation_servo_test.ino
+!/drawings/
+!/drawings/README.md
+
+# Private material remains excluded when extending the list above.
+/master plan*
+/claude output/
+/chat gpt output/
+/bom/*.png
+/docs/images/IMG_*
+/cad/native/
+/result.json
+~$*
+desktop.ini
+.DS_Store
